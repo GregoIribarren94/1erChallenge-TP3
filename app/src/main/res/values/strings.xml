@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">PrimerProyectoEjemplo</string>,
+    <string name="welcome_title">Discover Your\nDream Job here</string>
+    <string name="welcome_description">
+    Explore all the existing job roles based on your interest and study major
+</string>,
+    <string name="welcome_description_login">Welcome back you’ve been missed!</string>,
+    <string name="login_title">Login Here</string>,
+    <string name="forgot_password">Forgot your password?</string>,
+    <string name="create_account">Create new account</string>,
+    <string name="register_title">Create Account</string>,
+    <string name="register_descriptivo">Create an account so you can explore all the existing jobs</string>,
+    <string name="title_nueva_cuenta">Already have an account</string>
+
+</resources>
+

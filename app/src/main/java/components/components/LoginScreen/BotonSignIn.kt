@@ -1,0 +1,43 @@
+package components.components.LoginScreen
+
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.NombreProyecto.ui.theme.BlueCustom
+
+@Composable
+fun botonSigIn() {
+    Button(
+        onClick = { },
+
+        modifier = Modifier
+            .width(357.dp) //  mismo ancho que inputs
+            .padding(top = 15.dp)
+            .fillMaxWidth()
+            .height(60.dp),
+
+    shape = RoundedCornerShape(10.dp),
+
+        colors = ButtonDefaults.buttonColors(
+            containerColor = BlueCustom
+        )
+    ) {
+        Text(
+            text = "Sign In",
+            color = Color.White,
+            fontSize = 20.sp,
+            fontWeight = FontWeight.SemiBold
+        )
+    }
+}
